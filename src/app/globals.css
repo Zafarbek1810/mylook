@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-comfortaa);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-comfortaa), Arial, Helvetica, sans-serif;
+}
+
+/* Mobile-first responsive design */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Telegram Web App specific styles */
+.tg-viewport {
+  height: 100vh;
+  overflow-y: auto;
+}
